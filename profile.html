@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplyOnce - Profile</title>
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">ApplyOnce</a>
+        <nav>
+            <a href="scholarships.html">Scholarships</a>
+            <a href="contact us.html">Contact</a>
+            <a href="applications.html">Applications</a>
+            <a href="profile.html" class="active">Profile</a>
+            <a href="index.html" class="btn-outline">Sign out</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Profile</h1>
+        <p class="subtitle" id="fields-left">10 required fields left. These details are sent with every application.</p>
+
+        <form id="profile-form">
+            <h4 class="section-label">PERSONAL</h4>
+            <div class="form-grid">
+                <div>
+                    <label>Full name</label>
+                    <input type="text" id="fullName" value="Sandile Mnisi" required>
+                </div>
+                <div>
+                    <label>Phone</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div>
+                    <label>ID or passport number</label>
+                    <input type="text" id="idNumber" required>
+                </div>
+                <div>
+                    <label>Date of birth</label>
+                    <input type="date" id="dob" required>
+                </div>
+                <div>
+                    <label>Gender</label>
+                    <select id="gender" required>
+                        <option value="">Select</option>
+                        <option value="Female">Female</option>
+                        <option value="Male">Male</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Nationality</label>
+                    <input type="text" id="nationality" value="South African" required>
+                </div>
+                <div>
+                    <label>Province</label>
+                    <select id="province" required>
+                        <option value="">Select</option>
+                        <option value="Gauteng">Gauteng</option>
+                        <option value="Western Cape">Western Cape</option>
+                        <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+                        <option value="Eastern Cape">Eastern Cape</option>
+                        <option value="Free State">Free State</option>
+                        <option value="Limpopo">Limpopo</option>
+                        <option value="Mpumalanga">Mpumalanga</option>
+                        <option value="North West">North West</option>
+                        <option value="Northern Cape">Northern Cape</option>
+                    </select>
+                </div>
+                <div>
+                    <label>City or town</label>
+                    <input type="text" id="city" required>
+                </div>
+            </div>
+
+            <h4 class="section-label">EDUCATION</h4>
+            <div class="form-grid">
+                <div>
+                    <label>School or university</label>
+                    <input type="text" id="institution" required>
+                </div>
+                <div>
+                    <label>Qualification</label>
+                    <select id="qualification" required>
+                        <option value="">Select</option>
+                        <option value="Matric">Matric</option>
+                        <option value="Diploma">Diploma</option>
+                        <option value="Undergraduate Degree">Undergraduate Degree</option>
+                        <option value="Honours / Masters">Honours / Masters</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-black">Save profile</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; ST10501318</p>
+    </footer>
+
+    <script src="Script/script.js"></script>
+</body>
+</html>

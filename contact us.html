@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplyOnce - Contact</title>
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">ApplyOnce</a>
+        <nav>
+            <a href="scholarships.html">Scholarships</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="applications.html">Applications</a>
+            <a href="profile.html">Profile</a>
+            <a href="index.html" class="btn-outline">Sign out</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Contact</h1>
+        <p class="subtitle">Questions about your profile or scholarship applications.</p>
+        <form onsubmit="event.preventDefault(); alert('Message sent.'); this.reset();" class="contact-form">
+            <label>Email</label>
+            <input type="email" required>
+            <label>Message</label>
+            <textarea rows="4" required></textarea>
+            <button type="submit" class="btn-black">Send message</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; ST10501318</p>
+    </footer>
+</body>
+</html>

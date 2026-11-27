@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplyOnce - Scholarships</title>
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">ApplyOnce</a>
+        <nav>
+            <a href="scholarships.html" class="active">Scholarships</a>
+            <a href="contact us.html">Contact</a>
+            <a href="applications.html">Applications</a>
+            <a href="profile.html">Profile</a>
+            <a href="index.html" class="btn-outline">Sign out</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Scholarships</h1>
+        <div class="filters">
+            <button class="filter-btn active" onclick="filterScholarships('all', this)">All</button>
+            <button class="filter-btn" onclick="filterScholarships('sa', this)">South Africa</button>
+            <button class="filter-btn" onclick="filterScholarships('worldwide', this)">Worldwide</button>
+        </div>
+
+        <div class="scholarship-list">
+            <div class="scholarship-item" data-region="worldwide">
+                <div>
+                    <small>EUROPEAN UNION &middot; EUROPE</small>
+                    <h3>Erasmus Mundus Joint Masters</h3>
+                    <p>Study in at least two European countries with full funding.</p>
+                    <small>Any (Masters) &middot; Full funding &middot; Closes 15 Jan 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyScholarship('Erasmus Mundus Joint Masters')">Apply</button>
+            </div>
+
+            <div class="scholarship-item" data-region="sa">
+                <div>
+                    <small>FUNZA LUSHAKA &middot; SOUTH AFRICA</small>
+                    <h3>Teaching Bursary</h3>
+                    <p>For students training to become teachers in priority subjects.</p>
+                    <small>Education &middot; Full cost of study &middot; Closes 31 Jan 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyScholarship('Teaching Bursary')">Apply</button>
+            </div>
+
+            <div class="scholarship-item" data-region="sa">
+                <div>
+                    <small>THUTHUKA (SAICA) &middot; SOUTH AFRICA</small>
+                    <h3>Chartered Accountancy Bursary</h3>
+                    <p>Supports students pursuing a CA(SA) qualification.</p>
+                    <small>Accounting &middot; Full tuition + mentoring &middot; Closes 28 Feb 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyScholarship('Chartered Accountancy Bursary')">Apply</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; ST10501318</p>
+    </footer>
+
+    <script src="Script/script.js"></script>
+</body>
+</html>

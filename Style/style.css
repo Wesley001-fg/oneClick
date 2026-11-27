@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.5;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #000000;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 20px;
+    text-decoration: none;
+    color: #000000;
+}
+
+nav a {
+    margin-left: 24px;
+    text-decoration: none;
+    color: #555555;
+    font-size: 14px;
+}
+
+nav a.active, nav a:hover {
+    color: #000000;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Typography & Buttons */
+.hero h1 {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #555555;
+    margin-bottom: 28px;
+    max-width: 480px;
+}
+
+.btn-black {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 12px 24px;
+    border: 1px solid #000000;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 20px;
+    border: 1px solid #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 80px;
+}
+
+/* Home Steps */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #000000;
+}
+
+.step {
+    padding: 24px 20px;
+    border-right: 1px solid #000000;
+}
+
+.step:last-child {
+    border-right: none;
+}
+
+.step h2 {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+/* Scholarships */
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border: 1px solid #cccccc;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background: #000000;
+    color: #ffffff;
+    border-color: #000000;
+}
+
+.scholarship-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    border-top: 1px solid #000000;
+}
+
+.scholarship-item h3 {
+    margin: 4px 0;
+    font-size: 20px;
+}
+
+.scholarship-item small {
+    color: #555555;
+    font-size: 12px;
+}
+
+/* Forms & Profile */
+.section-label {
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 8px;
+    margin: 30px 0 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    background: #ffffff;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.contact-form {
+    max-width: 500px;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #000000;
+    margin-top: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 13px;
+    color: #555555;
+}
