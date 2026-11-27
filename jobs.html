@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>oneClick - Jobs</title>
+        <link rel="stylesheet" href="Style/style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="logo">oneClick</a>
+            <nav>
+            <a href="scholarships.html">Scholarships</a>
+            <a href="jobs.html" class="active">Jobs</a>
+            <a href="contact us.html">Contact</a>
+            <a href="applications.html">Applications</a>
+            <a href="profile.html">Profile</a>
+            <a href="index.html" class="btn-outline">Sign out</a>
+        </nav>
+        </header>
+
+        <main class="container">
+        <h1>Jobs</h1>
+
+        <!-- Type Filters -->
+        <div class="filters" style="margin-bottom: 12px;">
+            <button class="filter-btn type-btn active" onclick="filterJobs('type', 'all', this)">All types</button>
+            <button class="filter-btn type-btn" onclick="filterJobs('type', 'job', this)">Jobs</button>
+            <button class="filter-btn type-btn" onclick="filterJobs('type', 'internship', this)">Internships</button>
+            <button class="filter-btn type-btn" onclick="filterJobs('type', 'learnership', this)">Learnerships</button>
+        </div>
+
+        <!-- Region Filters -->
+        <div class="filters">
+            <button class="filter-btn region-btn active" onclick="filterJobs('region', 'all', this)">All</button>
+            <button class="filter-btn region-btn" onclick="filterJobs('region', 'sa', this)">South Africa</button>
+            <button class="filter-btn region-btn" onclick="filterJobs('region', 'worldwide', this)">Worldwide</button>
+        </div>
+
+        <div class="scholarship-list">
+            <div class="scholarship-item job-item" data-type="learnership" data-region="sa">
+                <div>
+                    <small>LEARNERSHIP &middot; MICT SETA &middot; SOUTH AFRICA</small>
+                    <h3>IT Support Learnership NQF 4</h3>
+                    <p>12-month end-user computing learnership for matriculants.</p>
+                    <small>IT &middot; R4 500 stipend per month &middot; Closes 31 Jan 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyJob('IT Support Learnership NQF 4')">Apply</button>
+            </div>
+
+            <div class="scholarship-item job-item" data-type="job" data-region="sa">
+                <div>
+                    <small>JOB &middot; SHOPRITE &middot; SOUTH AFRICA</small>
+                    <h3>Retail Store Assistant</h3>
+                    <p>Serve customers and manage stock. Various stores.</p>
+                    <small>Retail &middot; R6 500 per month &middot; Closes 31 Jan 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyJob('Retail Store Assistant')">Apply</button>
+            </div>
+
+            <div class="scholarship-item job-item" data-type="internship" data-region="sa">
+                <div>
+                    <small>INTERNSHIP &middot; ESKOM &middot; SOUTH AFRICA</small>
+                    <h3>Engineering Internship</h3>
+                    <p>12-month graduate internship in electrical and mechanical engineering.</p>
+                    <small>Engineering &middot; R8 000 stipend per month &middot; Closes 28 Feb 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyJob('Engineering Internship')">Apply</button>
+            </div>
+
+            <div class="scholarship-item job-item" data-type="job" data-region="worldwide">
+                <div>
+                    <small>JOB &middot; REMOTE GLOBAL &middot; WORLDWIDE</small>
+                    <h3>Junior Web Developer</h3>
+                    <p>Build and maintain responsive web applications for international clients.</p>
+                    <small>Technology &middot; $2 500 per month &middot; Closes 15 Mar 2027</small>
+                </div>
+                <button class="btn-black" onclick="applyJob('Junior Web Developer')">Apply</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; ST10501318</p>
+    </footer>
+
+    <script src="Script/script.js"></script>
+    </body>
+    </html>
