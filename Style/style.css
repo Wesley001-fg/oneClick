@@ -1,14 +1,10 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: Arial, Helvetica, sans-serif;
+* { /* universal selector applying the following style to every page*/
+    font-family: Arial;
 }
 
 body {
     background-color: #ffffff;
     color: #000000;
-    line-height: 1.5;
 }
 
 .navbar {
@@ -29,17 +25,11 @@ body {
 nav a {
     margin-left: 24px;
     text-decoration: none;
-    color: #555555;
+    color: #000000;
     font-size: 14px;
 }
 
-nav a.active, nav a:hover {
-    color: #000000;
-}
-
 .container {
-    max-width: 1000px;
-    margin: 60px auto;
     padding: 0 20px;
 }
 
